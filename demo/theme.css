@@ -1,0 +1,2 @@
+:root{--font-body:'Manrope', system-ui, sans-serif;--font-head:'Unbounded', 'Arial Rounded MT Bold', system-ui, sans-serif;--bg:#FCFAFB;--surface:#FFFFFF;--surface-2:#F7EEF5;--text:#1A1720;--muted:#635D6B;--accent:#D42F86;--accent-dark:#A51E66;--accent-text:#FFFFFF;--line:#EEE3EC;--ochre:#3BC4CF;--hero-bg:#1A1720;--hero-text:#FFFFFF;--hero-eyebrow:#7FDDE4;--hero-muted:#CFC8D6;--ok:#2F7A55;--err:#B3261E;--telegram:#1C78AA;--radius:18px;--radius-sm:12px;--gap:16px;--shadow:0 10px 30px rgba(26,23,32,.10)}
+body{font-family:var(--font-body)}

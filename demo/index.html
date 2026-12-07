@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" id="theme-color" content="#FCFAFB">
+<link rel="icon" href="data:,">
+<title>MOUSY nails — reserva online (demo)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="theme.css">
+<style>
+.demo-bar { background: var(--text); color: var(--accent-text); font-size: 13px; line-height: 1.4; padding: 9px 16px; text-align: center; }
+.demo-bar a { color: var(--accent-text); font-weight: 600; text-underline-offset: 3px; }
+.demo-contact { text-align: center; padding: 0 18px 28px; font-size: 15px; }
+.demo-contact a { color: var(--accent-dark); font-weight: 600; text-underline-offset: 3px; }
+.demo-contact span { display: block; margin-top: 6px; }
+.svc .pr { font-size: 14px; white-space: normal; text-align: right; max-width: 9.5em; line-height: 1.25; }
+.hero .btn { background: var(--accent); color: #fff; }
+.hero .btn:hover { background: #fff; color: var(--text); }
+.demo-note { text-align: center; color: var(--muted); font-size: 13px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="demo-bar">Versión de demostración: así ve la clienta la reserva. Aquí no se guarda nada. <a href="../index.html">← Volver a la presentación</a></div>
+<header class="top">
+  <a class="logo" href="./index.html"><span id="brand"></span><small id="brand-sub"></small></a>
+  <a class="ig" id="ig" href="#" target="_blank" rel="noopener">Instagram</a>
+</header>
+
+<main>
+  <section id="hero" class="hero" data-feature="booking">
+    <p class="eyebrow" id="where"></p>
+    <h1 data-t="site.heroTitle"></h1>
+    <p class="sub" data-t="site.heroSub"></p>
+    <div class="cta"><a class="btn" href="#services" data-t="site.heroCta"></a></div>
+    <div id="gal" class="gal" data-feature="gallery"></div>
+  </section>
+
+  <nav class="steps" id="steps" data-t-aria="site.stepsAria">
+    <span data-s="1" class="on" data-t="site.stepService"></span><i></i><span data-s="2" data-t="site.stepTime"></span><i></i><span data-s="3" data-t="site.stepData"></span>
+  </nav>
+
+  <section id="step-svc" class="step act">
+    <h2 id="services" data-t="site.services"></h2>
+    <div id="chips" class="chips" role="tablist"></div>
+    <div id="list" class="list"></div>
+  </section>
+
+  <section id="step-dt" class="step">
+    <button class="back" type="button" id="back-svc" data-t="site.backServices"></button>
+    <div id="chosen" class="chosen"></div>
+    <h3 data-t="site.master"></h3>
+    <div id="mstrs" class="masters"></div>
+    <h3 data-t="site.date"></h3>
+    <div id="cal" class="cal"></div>
+    <h3 data-t="site.time"></h3>
+    <div id="slots" class="slots" aria-live="polite"></div>
+  </section>
+
+  <section id="step-form" class="step">
+    <button class="back" type="button" id="back-dt" data-t="site.backTime"></button>
+    <h2 data-t="site.formTitle"></h2>
+    <div id="sum" class="chosen"></div>
+    <form id="book-f" novalidate>
+      <label class="f"><span data-t="site.name"></span><input id="n" type="text" autocomplete="name" data-t-ph="site.namePh" required></label>
+      <label class="f"><span data-t="site.phone"></span><input id="p" type="tel" inputmode="tel" autocomplete="tel" data-t-ph="site.phonePh" required></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn wide" type="submit" id="go" data-t="site.submit"></button>
+      <p class="hint" data-t="site.formHint"></p>
+    </form>
+  </section>
+
+  <section id="step-ok" class="step">
+    <div class="done">
+      <svg class="tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 14-16"/></svg>
+      <h2 data-t="site.doneTitle"></h2>
+      <div id="ok-d" class="chosen"></div>
+      <div id="bot-c"></div>
+      <div class="perks">
+        <h3 data-t="site.perksTitle"></h3>
+        <ul id="perks"></ul>
+      </div>
+      <button class="btn ghost wide" type="button" id="ics" data-t="site.ics"></button>
+      <button class="link" type="button" id="again" data-t="site.again"></button>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="f"></footer>
+<p class="demo-contact"><a href="tel:+34661546326">661 54 63 26</a><span><a href="https://wa.me/34661546326" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://instagram.com/mousynails_" target="_blank" rel="noopener">@mousynails_</a></span><span><a href="https://www.google.com/maps/search/?api=1&amp;query=C.+Uni%C3%B3n+Musical+Torrevejense+41+Torrevieja" target="_blank" rel="noopener">C. Unión Musical Torrevejense 41, Torrevieja</a></span></p>
+<script src="demo.js"></script>
+<script type="module" src="../app.js"></script>
+</body>
+</html>
